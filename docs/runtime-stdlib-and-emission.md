@@ -6,7 +6,7 @@ The standard library is authored as Ace source in `std/*.ace`. CMake runs `cmake
 generate C++ data that creates in-memory `FileBuffer`s at compiler startup. This gives std source
 real paths and source locations while shipping it inside the compiler binary.
 
-This replaced hundreds of lines of source text embedded manually in `src/Std.cpp` (`fc6cd7f`). The
+This replaced hundreds of lines of source text embedded manually in `src/Std.cpp` (`99e0f91`). The
 design goal is both readable/testable Ace source and a self-contained compiler executable.
 
 Embedded buffers carry `SourceOrigin::Compiler`; files read from package paths carry

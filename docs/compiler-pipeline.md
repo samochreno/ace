@@ -64,7 +64,7 @@ Use the information test:
 - Does validity depend on the complete set of impls/types? Whole-program diagnosis.
 - Is the valid operation being translated to LLVM? Emission.
 
-The reference-binding refactor in `3b94abd` is the clearest precedent: the parser/sema-creation path
+The reference-binding refactor in `ea9ab81` is the clearest precedent: the parser/sema-creation path
 kept a `CastExprSema`, while lvalue and reference-binding legality moved to `CreateTypeChecked()`.
 
 ## Current Deviations

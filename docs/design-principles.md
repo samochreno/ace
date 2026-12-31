@@ -20,9 +20,9 @@ Declarations become symbols owned by scopes. Linear control-flow facts become
 `ControlFlowInstruction`s. LLVM values exist only during emission.
 
 Do not use one representation as a vague container for several stages. The 2023 refactor in
-`bb07576` deliberately replaced generic "nodes" and "bound nodes" with the more precise syntax and
-sema vocabulary. The later `ControlFlowNode` to `ControlFlowInstruction` refactor (`a1e7ede`,
-`7b9cf95`) reinforced the same rule: names should say what a thing is in the pipeline.
+`bd58c09` deliberately replaced generic "nodes" and "bound nodes" with the more precise syntax and
+sema vocabulary. The later `ControlFlowNode` to `ControlFlowInstruction` refactor (`3c47a58`,
+`92ada75`) reinforced the same rule: names should say what a thing is in the pipeline.
 
 ## Transform Immutably
 
@@ -98,7 +98,7 @@ Resolution, conversion, and operator behavior should have one canonical path. St
 preferred over aliases and compatibility fallbacks. When a feature changes direction, remove the
 old model rather than layering another model over it.
 
-The trait-member refactor (`45ef9dc`) is a useful precedent: instance trait members resolve through
+The trait-member refactor (`f5e0b7f`) is a useful precedent: instance trait members resolve through
 applicable impl bodies. The operator restoration (`4084476`) shows the desired trait-backed
 direction, but current operator lookup still mixes native maps and trait impls. It is an open
 cutover, not an established one-path contract.

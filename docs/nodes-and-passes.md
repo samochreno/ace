@@ -120,7 +120,7 @@ localized cycles through scopes, symbols, and bound semas; global scope clearing
 teardown boundary for those relationships.
 
 Cycles should not be introduced casually. Parent links on parameter/type-parameter symbols are
-borrowed raw pointers, not shared ownership. The parent-binding refactors (`d62cc20`, `ca9cf65`)
+borrowed raw pointers, not shared ownership. The parent-binding refactors (`28a5cd8`, `3a3b76f`)
 made those relationships explicit and bound them only after declaration/instantiation.
 
 ## New Node Checklist

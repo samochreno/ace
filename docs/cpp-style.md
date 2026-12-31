@@ -121,7 +121,7 @@ Both are `[[nodiscard]]` and intentionally move-only. Collect diagnostics throug
 `Expected`. Use an error symbol or placeholder sema when later phases can safely continue; do not
 invent a placeholder merely to avoid propagating a fatal result.
 
-Prefer `std::nullopt` for an absent optional branch. Commit `c3078d0` deliberately replaced
+Prefer `std::nullopt` for an absent optional branch. Commit `33a75d8` deliberately replaced
 ambiguous optional ternaries with explicit `std::nullopt` branches.
 
 ## Assertions, Diagnostics, And Exceptions

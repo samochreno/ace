@@ -81,7 +81,7 @@ Resolution distinguishes inherent and trait sources.
 4. No match falls through to constrained-trait prototypes where appropriate.
 5. Multiple matching impl members produce an ambiguity diagnostic.
 
-The implementation refactor in `45ef9dc` is the current direction: concrete instance members are
+The implementation refactor in `f5e0b7f` is the current direction: concrete instance members are
 resolved from matching impl bodies, not synthetic trait scopes. Do not restore a second legacy
 lookup route. The remaining `CollectImplOfFor` TODO comments indicate cleanup is unfinished, not
 that the model should be bypassed.
